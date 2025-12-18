@@ -1,0 +1,63 @@
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+h3 {
+    color: #3498db;
+}
+
+input, button {
+    padding: 12px;
+    margin: 10px 0;
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.resource-option, .notification, .booked-item {
+    padding: 15px;
+    background: #ecf0f1;
+    margin: 10px 0;
+    border-radius: 6px;
+}
+
+.notification {
+    background-color: #f39c12;
+    color: white;
+}
+
+.booked-item {
+    background-color: #27ae60;
+    color: white;
+}
+
+.logout-button {
+    background-color: #e74c3c;
+}
